@@ -1,2 +1,2 @@
-# 8values.github.io
-The 8values Political Quiz measures individuals' political values, including Equality, Nation, Liberty, Tradition, Markets, World, Authority, and Progress.
+# Post Label Judaism
+The Post Label Judaism Quiz measures individuals Jew's political and religious views across 8 Axes, {values, including Equality, Nation, Liberty, Tradition, Markets, World, Authority, and Progress}.
